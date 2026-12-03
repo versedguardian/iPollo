@@ -1,4 +1,15 @@
-# Apollo-Reborn
+# iPollo
+
+iPollo is an independent fork of the [Apollo Reborn](https://github.com/Apollo-Reborn/Apollo-Reborn) tweak for [Apollo for Reddit](https://apolloapp.io/), the iOS app created by Christian Selig. The tweak builds on Apollo-ImprovedCustomApi by JeffreyCA and the work of the Apollo Reborn maintainers and contributors credited below.
+
+The tweak source is licensed under the [GNU General Public License, version 3](LICENSE). The original Apollo app and its assets are subject to their own terms.
+
+**December 2, 2026.** The iPollo fork was established under this name and this README was updated to document its origin and license.
+
+## Apollo Reborn upstream documentation
+
+The release links and installation instructions below refer to Apollo Reborn.
+
 [![Subreddit](https://img.shields.io/reddit/subreddit-subscribers/ApolloReborn?style=flat&logoColor=purple&label=join%20r%2FApolloReborn&color=%238a02fe)](https://www.reddit.com/r/ApolloReborn/) ![GitHub Release](https://img.shields.io/github/v/release/Apollo-Reborn/Apollo-Reborn)
 
 iOS tweak for [Apollo for Reddit app](https://apolloapp.io/) that lets you continue using Apollo with your own API keys after its shutdown in June 2023. The tweak also unlocks several Ultra features and includes several enhancements and fixes.
